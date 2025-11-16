@@ -1,0 +1,13 @@
+langchain
+langchain-openai
+python-dotenv
+langchain-community
+wikipedia
+pinecone
+langchain_pinecone
+sqlalchemy
+Pillow
+pandas
+tabulate
+requests
+streamlit

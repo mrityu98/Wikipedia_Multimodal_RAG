@@ -1,0 +1,25 @@
+﻿# Environment & Secrets
+.env
+.env.*
+*.key
+
+# Database & Data
+*.db
+*.sqlite
+data/database/
+data/images/
+data/raw/
+data/processed/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
